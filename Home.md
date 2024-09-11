@@ -18,7 +18,7 @@ Files up and down : [Claro drive](https://cdrive.page.link/vk8qPRaemUXDh1x7A)
 - **Lección 1.3:** Ejemplos prácticos
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://ibb.co/6XgVCdB" alt="Descripción 1" style="width: 200px; height: auto;">
+  <img src="https://ibb.co/Nt7zCVm" alt="Descripción 1" style="width: 200px; height: auto;">
   <img src="URL_DE_LA_IMAGEN_2" alt="Descripción 2" style="width: 200px; height: auto;">
   <img src="URL_DE_LA_IMAGEN_3" alt="Descripción 3" style="width: 200px; height: auto;">
   <img src="URL_DE_LA_IMAGEN_4" alt="Descripción 4" style="width: 200px; height: auto;">
