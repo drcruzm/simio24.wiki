@@ -2,7 +2,7 @@
 
 ## Sesiones de Clase
 
-| Tema 1     | Tema 2     | Tema 3     | Tema 4     |
+| Agosto     | Septiembre | Octubre | Noviembre|
 |------------|------------|------------|------------|
 | Subtema 1  | Subtema 2  | Subtema 3  | Subtema 4  |
 | Subtema 5  | Subtema 6  | Subtema 7  | Subtema 8  |
