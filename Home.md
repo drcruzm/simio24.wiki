@@ -17,12 +17,7 @@ Files up and down : [Claro drive](https://cdrive.page.link/vk8qPRaemUXDh1x7A)
 - **Lección 1.2:** [File problema 3](https://github.com/drcruzm/simio24/blob/e03c9a3121b95c6c88da7660a8b04337ebad45c5/prob3-tran%2B2.spfx)
 - **Lección 1.3:** Ejemplos prácticos
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-  <img src="https://ibb.co/Nt7zCVm" alt="Descripción 1" style="width: 200px; height: auto;">
-  <img src="URL_DE_LA_IMAGEN_2" alt="Descripción 2" style="width: 200px; height: auto;">
-  <img src="URL_DE_LA_IMAGEN_3" alt="Descripción 3" style="width: 200px; height: auto;">
-  <img src="URL_DE_LA_IMAGEN_4" alt="Descripción 4" style="width: 200px; height: auto;">
-</div>
+
 
 
 
