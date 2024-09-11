@@ -2,4 +2,6 @@ Welcome to the simio24 wiki!
 
 [Septiembre 6](https://cdrive.page.link/3PnbzHAGumSYEcQP7)
 
+File problema 3: [clic Aqui!](https://github.com/drcruzm/simio24/blob/e03c9a3121b95c6c88da7660a8b04337ebad45c5/prob3-tran%2B2.spfx)
+
 
