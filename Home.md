@@ -1,8 +1,12 @@
-Welcome to the simio24 wiki!
+## Welcome to the simio24 wiki!
+
+## Archivos de Clase
 
 [Clase Septiembre 6](https://cdrive.page.link/3PnbzHAGumSYEcQP7)
 
 Files up and down : [Claro drive](https://cdrive.page.link/vk8qPRaemUXDh1x7A)
+
+## Clases
 
 Problemas Simio SWAY 1 :  [SWAY 1](https://sway.cloud.microsoft/kNcozsyPkB6yI0iq?ref=Link)
 
